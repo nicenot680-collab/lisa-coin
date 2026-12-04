@@ -1,0 +1,6 @@
+{
+  "name": "Lisa's Coin & Error Scanner",
+  "description": "Identify U.S. coins, inspect obverse and reverse sides for mint errors and varieties, and save field finds locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

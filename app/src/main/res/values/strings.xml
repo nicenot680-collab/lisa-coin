@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Lisa\'s Coin &amp; Error Scanner</string>
+    <string name="tab_scan">Scan Coin</string>
+    <string name="tab_vault">Saved Finds</string>
+    <string name="tab_specs">Coin Guide</string>
+    <string name="hero_title">Numismatic Field Loupe</string>
+    <string name="hero_subtitle">Capture obverse &amp; reverse for mint error, variety, and silver inspection</string>
+    <string name="obverse_label">Obverse (Front)</string>
+    <string name="reverse_label">Reverse (Back)</string>
+    <string name="take_photo">Camera</string>
+    <string name="pick_gallery">Gallery</string>
+    <string name="zoom_crop">Loupe Crop</string>
+    <string name="analyze_coin">Inspect Coin with AI</string>
+    <string name="analyzing_coin">Examining die details &amp; mint marks…</string>
+    <string name="preprocessing_coin">Detecting coin rim &amp; enhancing contrast…</string>
+    <string name="retry_scan">Retry Inspection</string>
+    <string name="save_to_vault">Save to Finds</string>
+    <string name="saved_to_vault">Saved to Finds</string>
+    <string name="disclaimer_text">Informational AI estimate based on photos only—not a certified grading appraisal (PCGS/NGC). Always confirm under a 10x loupe or with a professional numismatist.</string>
+    <string name="camera_permission_rationale">Camera access lets you use the macro coin alignment viewfinder and torch. You can also pick photos from your gallery anytime.</string>
+    <string name="grant_camera">Allow Camera</string>
+</resources>
